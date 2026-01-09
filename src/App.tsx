@@ -1,7 +1,12 @@
 import "./App.css";
+import { CameraButton } from "./camera/cameraButton";
 
 function App() {
-  return <>hii</>;
+  return (
+    <>
+      <CameraButton />
+    </>
+  );
 }
 
 export default App;
