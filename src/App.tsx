@@ -1,10 +1,13 @@
 import "./App.css";
-import { CameraButton } from "./camera/cameraButton";
+import { QrScanner } from "./camera/QrScan";
 
 function App() {
   return (
     <>
-      <CameraButton />
+      <div>
+        <h1>Scan QR</h1>
+        <QrScanner />
+      </div>
     </>
   );
 }
