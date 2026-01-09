@@ -1,9 +1,10 @@
-import { openCamera } from "./camera";
+// import { openCamera } from "./camera";
+import { QrScanner } from "./QrScan";
 
 export const CameraButton = () => {
   return (
     <div>
-      <button onClick={openCamera}>open camera</button>
+      <button onClick={QrScanner}>open camera</button>
       <video playsInline autoPlay />
     </div>
   );
